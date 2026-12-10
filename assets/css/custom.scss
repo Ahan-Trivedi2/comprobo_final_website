@@ -1,0 +1,140 @@
+.projects .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* responsive */
+@media (max-width: 992px) {
+  .projects .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .projects .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Make each card fill its cell */
+.projects .projects-grid .project-cell {
+  width: 100%;
+}
+
+.projects .projects-grid .project-cell > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+.projects .projects-grid .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* fixed image height */
+.projects .projects-grid .card figure {
+  margin: 0;
+}
+
+.projects .projects-grid .card figure img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* stretch white area */
+.projects .projects-grid .card .card-body {
+  flex: 1;
+}
+
+/* ===== Hard reset to guarantee normal grid flow ===== */
+.projects .projects-grid {
+  justify-items: stretch !important;   /* do not center items */
+  justify-content: start !important;
+}
+
+.projects .projects-grid .project-cell {
+  display: block !important;           /* cancel inline-block masonry remnants */
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.projects .projects-grid .project-cell > a {
+  display: block !important;
+  width: 100% !important;
+}
+
+.projects .projects-grid .project-cell .card {
+  width: 100% !important;
+  margin: 0 !important;               /* cancel auto-centering */
+}
+
+/* =========================================================
+   Internships page (bootstrap 2-col): equal-height cards
+   ========================================================= */
+
+/* Make each column a flex container so the card can stretch */
+.projects .row > .col {
+  display: flex;
+}
+
+/* If the include wraps card with a link, make link fill height */
+.projects .row > .col > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+/* Make the card itself fill the column and behave like your grid cards */
+.projects .row .card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fixed image height (same as projects grid) */
+.projects .row .card figure {
+  margin: 0;
+}
+
+.projects .row .card figure img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Stretch the card body so the overall height matches the tallest card */
+.projects .row .card .card-body {
+  flex: 1;
+}
+
+/* Optional: align titles so descriptions/buttons start same height */
+.projects .row .card .card-title {
+  min-height: 3.5em; /* tweak this if needed */
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 aspect ratio */
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
