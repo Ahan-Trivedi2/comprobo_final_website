@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://ahan-trivedi2.github.io/comprobo_final_website/sitemap.xml
