@@ -2,13 +2,13 @@
 
 CompRobo Final Project, Olin College of Engineering (Fall 2026)
 
-**Project website:** https://TODO-github-username.github.io/TODO-repo-name/
+**Project website:** https://ahan-trivedi2.github.io/comprobo_final_website/
 
 <!-- COURSE REQUIREMENT: The README focuses on functionality / overview and links to the
      website for graphics, demonstrations, and further details. -->
 
 ## Overview
-TODO: What the system does. See the [project website](https://TODO-github-username.github.io/TODO-repo-name/) for demos and details.
+TODO: What the system does. See the [project website](https://ahan-trivedi2.github.io/comprobo_final_website/) for demos and details.
 
 ## Dependencies
 - TODO (e.g. ROS 2 Humble, OpenCV, ...)
